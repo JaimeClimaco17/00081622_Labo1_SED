@@ -1,0 +1,36 @@
+    1  sudo apt update
+    2  sudo apt full-upgrade -y
+    3  whoami
+    4  a
+    5  ip a
+    6  mkdir prueba
+    7  ls
+    8  rm -r prueba
+    9  ls
+   10  cd Desktop
+   11  mkdir prueba
+   12  cd prueba
+   13  systemctl status ssh
+   14  sudo systemctl start ssh
+   15  systemctl status ssh
+   16  ip a
+   17  ip a | grep inet
+   18  sudo apt-get instal gnupg
+   19  sudo apt-get install gnupg
+   20  gpg --full-generate-key
+   21  gpg --list-keys
+   22  gpg --list-secrets-keys
+   23  ip a | grep inet
+   24  systemctl status ssh
+   25  systemctl start ssh
+   26  systemctl status ssh
+   27  ls
+   28  cd Desktop/
+   29  gpg --import ~/Desktop/raulkey.gpg
+   30  fpr
+   31  gpg --fingerprint 11B9A4AFBE8C624B
+   32  cd prueba
+   33  history > history.txt
+   34  cat history.txt
+   35  gpg --output history.txt.gpg --symmetric history.txt
+   36  cat history.txt.gpg
